@@ -91,8 +91,3 @@ describe("Add To List App", () => {
 });
 ```
 
----
-
-## 📄 License
-
-Distributed under the MIT License.
